@@ -21,7 +21,7 @@ body {
   @apply font-sans antialiased;
   @apply flex flex-col;
   @apply bg-stone-100 dark:bg-[#0D1117];
-  @apply text-black/50 dark:text-[#C9D1D9];
+  @apply text-stone-800 dark:text-[#C9D1D9];
 }
 
 header {
@@ -48,9 +48,11 @@ footer {
 }
 
 article {
-  @apply max-w-full prose dark:prose-invert prose-img:mx-auto prose-img:my-auto;
+  @apply max-w-full prose prose-stone dark:prose-invert prose-img:mx-auto prose-img:my-auto;
   @apply prose-headings:font-semibold prose-p:font-serif;
   @apply prose-headings:text-black prose-headings:dark:text-[#C9D1D9];
+  @apply prose-p:text-stone-800 prose-p:dark:text-[#C9D1D9];
+  @apply prose-li:text-stone-800 prose-li:dark:text-[#C9D1D9];
   @apply prose-a:text-black prose-a:dark:text-[#58A6FF];
   @apply prose-strong:text-black prose-strong:dark:text-[#58A6FF];
   @apply prose-code:text-black prose-code:dark:text-[#C9D1D9];
@@ -59,12 +61,12 @@ article {
 @layer utilities {
   article a {
     @apply font-sans text-current underline underline-offset-2;
-    @apply decoration-black/15 dark:decoration-[#58A6FF]/40;
+    @apply decoration-black/35 dark:decoration-[#58A6FF]/40;
     @apply transition-colors duration-300 ease-in-out;
   }
   article a:hover {
     @apply text-black dark:text-[#58A6FF];
-    @apply decoration-black/25 dark:decoration-[#58A6FF]/60;
+    @apply decoration-black/70 dark:decoration-[#58A6FF]/60;
   }
 }
 

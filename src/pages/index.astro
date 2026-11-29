@@ -26,7 +26,8 @@ const work = await Promise.all(
 const skills = await getCollection("skills");
 const education = (await getCollection("education"))
   .sort((a, b) => b.data.startDate.valueOf() - a.data.startDate.valueOf());
-const certifications = await getCollection("certifications");
+const certifications = (await getCollection("certifications"))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 // Group skills by category
 const skillsByCategory = skills.reduce((acc, skill) => {
