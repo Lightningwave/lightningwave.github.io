@@ -24,7 +24,8 @@ const work = await Promise.all(
 );
 
 const skills = await getCollection("skills");
-const education = await getCollection("education");
+const education = (await getCollection("education"))
+  .sort((a, b) => b.data.startDate.valueOf() - a.data.startDate.valueOf());
 const certifications = await getCollection("certifications");
 
 // Group skills by category
@@ -46,7 +47,7 @@ const skillsByCategory = skills.reduce((acc, skill) => {
       <section class="animate-fade-up">
         <article class="space-y-4">
           <p>
-            A recent Computer Science graduate with a Bachelors Degree in Digital Systems Security from the University of Wollongong and a Diploma in Information Technology from the Singapore Institute of Management, I have always been interested in computer programming and developing secure systems through Cybersecurity. My ultimate goal is to develop secure systems for protecting digital environments against today's threats.
+            Currently pursuing a Master of Science in Cybersecurity at Nanyang Technological University (NTU), building on a Bachelor's Degree in Digital Systems Security from the University of Wollongong and a Diploma in Information Technology from the Singapore Institute of Management. I have always been interested in computer programming, developing secure systems, penetration testing, and AI in cybersecurity, with the ultimate goal of protecting digital environments against today's threats.
           </p>
         </article>
       </section>
@@ -57,7 +58,7 @@ const skillsByCategory = skills.reduce((acc, skill) => {
         </h5>
         <article>
           <p>
-            Actively pursuing the HTB Certified Penetration Testing Specialist (HTB CPTS) certification to prepare for the OSCP exam, as the exam formats are similar. 
+            Having earned the HTB Certified Penetration Testing Specialist (HTB CPTS) certification, I am now practicing on OSCP-style machines in preparation for potentially taking the OSCP exam, while also participating in Capture The Flag (CTF) challenges using AI agents to explore AI in cybersecurity.
           </p>
         </article>
       </section>

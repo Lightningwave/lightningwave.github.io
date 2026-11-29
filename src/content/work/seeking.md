@@ -12,5 +12,6 @@ Currently seeking opportunities in cybersecurity and software development. I am 
 - Secure Software Development
 - Penetration Testing
 - Security Architecture
+- AI in Cybersecurity
 
 --- 
